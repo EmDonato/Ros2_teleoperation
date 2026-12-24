@@ -17,6 +17,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     cmake \
     python3-colcon-common-extensions \
     ros-jazzy-rmw-cyclonedds-cpp \
+    ros-jazzy-ros2-pulse \
     ros-jazzy-joy \
     ros-jazzy-teleop-twist-joy \
     && rm -rf /var/lib/apt/lists/*
